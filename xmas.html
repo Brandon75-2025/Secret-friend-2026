@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Secret Friends 26 December</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --green: #174b35;
+        --gold: #d4af37;
+        --cream: #fffaf0;
+        --red: #a62c38;
+        --text: #21312a;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        font-family: Georgia, "Times New Roman", serif;
+        color: var(--text);
+        background:
+          linear-gradient(rgba(248, 243, 232, 0.68), rgba(237, 245, 239, 0.68)),
+          url("FLAGS.jpg") center / cover fixed no-repeat;
+      }
+
+      header {
+        padding: 1.25rem 1.5rem;
+        color: white;
+        background: var(--green);
+        text-align: center;
+        border-bottom: 4px solid var(--gold);
+      }
+
+      header h1 {
+        margin: 0;
+        font-size: clamp(1.5rem, 5vw, 2.5rem);
+        letter-spacing: 0.12em;
+      }
+
+      nav {
+        display: flex;
+        justify-content: center;
+        gap: 0.75rem;
+        padding: 0.75rem 1rem;
+        background: rgba(255, 250, 240, 0.96);
+        border-bottom: 1px solid rgba(23, 75, 53, 0.16);
+      }
+
+      nav a {
+        color: var(--green);
+        font-family: Arial, sans-serif;
+        font-weight: bold;
+        text-decoration: none;
+        padding: 0.55rem 0.9rem;
+        border-radius: 999px;
+      }
+
+      nav a:hover,
+      nav a:focus {
+        color: white;
+        background: var(--red);
+      }
+
+      main {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 2.5rem 1rem 4rem;
+      }
+
+      .page-heading {
+        text-align: center;
+        margin-bottom: 2rem;
+      }
+
+      .page-heading h2 {
+        margin: 0;
+        color: var(--green);
+        font-size: clamp(1.8rem, 6vw, 3.2rem);
+      }
+
+      .page-heading p {
+        margin: 0.75rem 0 0;
+        color: #5d665f;
+        font-family: Arial, sans-serif;
+        font-size: 1.05rem;
+      }
+
+      .encouragement-list {
+        display: grid;
+        gap: 1.25rem;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+        counter-reset: friend;
+      }
+
+      .encouragement-list li {
+        counter-increment: friend;
+        position: relative;
+        padding: 1.5rem 1.5rem 1.5rem 5.25rem;
+        background: rgba(255, 250, 240, 0.94);
+        border: 1px solid rgba(23, 75, 53, 0.16);
+        border-radius: 1rem;
+        box-shadow: 0 12px 30px rgba(23, 75, 53, 0.08);
+      }
+
+      .encouragement-list li::before {
+        content: counter(friend);
+        position: absolute;
+        left: 1.25rem;
+        top: 50%;
+        transform: translateY(-50%);
+        display: grid;
+        width: 3rem;
+        height: 3rem;
+        place-items: center;
+        color: white;
+        background: var(--red);
+        border: 3px solid var(--gold);
+        border-radius: 50%;
+        font-family: Arial, sans-serif;
+        font-weight: bold;
+        font-size: 1.25rem;
+      }
+
+      .encouragement-list h3 {
+        margin: 0 0 0.55rem;
+        color: var(--green);
+        font-size: 1.55rem;
+      }
+
+      .encouragement-list p {
+        margin: 0;
+        line-height: 1.65;
+        font-family: Arial, sans-serif;
+        font-size: 1.05rem;
+      }
+
+      .highlight {
+        color: var(--red);
+        font-weight: bold;
+      }
+
+      section {
+        scroll-margin-top: 1rem;
+      }
+
+      .contact-box {
+        max-width: 600px;
+        margin: 0 auto 2.5rem;
+        padding: 1.25rem;
+        text-align: center;
+        background: rgba(255, 250, 240, 0.94);
+        border: 1px solid rgba(23, 75, 53, 0.16);
+        border-radius: 1rem;
+      }
+
+      .contact-box p {
+        margin: 0.35rem 0;
+        font-family: Arial, sans-serif;
+      }
+
+      @media (max-width: 520px) {
+        main {
+          padding-top: 1.75rem;
+        }
+
+        .encouragement-list li {
+          padding: 1.25rem 1.25rem 1.25rem 4.75rem;
+        }
+
+        .encouragement-list li::before {
+          left: 1rem;
+          width: 2.6rem;
+          height: 2.6rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Wlcome lo yumi Everyone</h1>
+    </header>
+
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#contacts">Contacts</a>
+      <a href="#secrets-friends">Secrets Friends 26 Dec 2026</a>
+    </nav>
+
+    <main>
+      <section id="home">
+        <div class="page-heading">
+          <h2><strong>Welkam lo yumi Everyone</strong></h2>
+          <p>
+            <strong
+              >Powerful words to encourage us through every challenge we
+              face.</strong
+            >
+          </p>
+        </div>
+      </section>
+
+      <section id="secrets-friends">
+        <div class="page-heading">
+          <h2>Secrets Friends 26 Dec 2026</h2>
+          <p>Redim wonem i stap blo encogargem friend blo yu.</p>
+        </div>
+
+        <ol class="encouragement-list">
+          <li>
+            <h3>ЛИСИАН</h3>
+            <p>
+              Even when studying feels difficult,
+              <span class="highlight">believe in your progress.</span> Every
+              small effort is building a stronger and wiser future. You are
+              capable of more than you know.
+            </p>
+          </li>
+          <li>
+            <h3>Бенне</h3>
+            <p>
+              Do not let today's difficulties decide tomorrow's future.
+              <span class="highlight">Take one step at a time,</span> stay
+              patient, and keep moving forward. Your perseverance will become
+              your strength.
+            </p>
+          </li>
+          <li>
+            <h3>ЕСТЕР</h3>
+            <p>
+              Your value is not measured by grades or setbacks.
+              <span class="highlight"
+                >You are talented, strong, and worthy.</span
+              >
+              Learn from every challenge, trust the process, and never give up
+              on yourself.
+            </p>
+          </li>
+          <li>
+            <h3>ЕСАЛИН</h3>
+            <p>
+              When the journey feels heavy, remember why you started.
+              <span class="highlight">Rest if you need to,</span> but do not
+              quit. Every lesson you learn and every obstacle you overcome is
+              preparing you for success.
+            </p>
+          </li>
+          <li>
+            <h3>Брандон</h3>
+            <p>
+              Be kind to yourself while you work toward your goals.
+              <span class="highlight"
+                >Success is built through courage, patience, and faith.</span
+              >
+              Keep believing, keep studying, and keep shining.
+            </p>
+          </li>
+          <li>
+            <h3>Анги</h3>
+            <p>
+              Your determination can turn every challenge into an opportunity.
+              <span class="highlight"
+                >Stay confident, keep learning, and trust your journey.</span
+              >
+              Great things are possible when you believe in yourself.
+            </p>
+          </li>
+        </ol>
+      </section>
+
+      <section id="contacts">
+        <div class="contact-box">
+          <h2>Contacts</h2>
+          <p>
+            <strong>Наупа Брандон</strong>
+            <q
+              >Gud time MO Bad time yumi <STROMG>REMEMBER</STROMG> God i stap
+              wetem yumi</q
+            >
+          </p>
+          <hr />
+          <p>
+            Email:
+            <a href="yumi contactem yumi wan wan everytime lo gud mo bad time "
+              >yumi contactem yumi wan wan everytime lo gud mo bad time
+            </a>
+          </p>
+          <p>Yumi supportem yumi oltime.</p>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
